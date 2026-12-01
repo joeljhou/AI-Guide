@@ -5,7 +5,7 @@
       "_text": "基础",
       "spring-ai": "OpenAI",
       "spring-ai-dashscope": {
-        "_text": "IT老齐", "_meta": { "style": "core" },
+        "_text": "IT老齐", "_meta": { "style": "focus" },
         "src": {
           "main": {
             "java/cn/geekyspace/springaidashscope": {
@@ -22,6 +22,21 @@
           "test/java/cn/geekyspace/springaidashscope": {
             "integration": "集成测试",
             "unit": "单元测试"
+          }
+        }
+      },
+      "spring-reactive": {
+        "src": {
+          "main": {
+            "java/cn/geekyspace/springreactive": {
+              "reactor": {
+                "FluxMonoSubscriber.java": "一、Flux 和 Mono 订阅",
+                "HandlingErrors.java": "四、处理错误",
+                "ProgrammaticSequence.java": "二、编程方式创建序列",
+                "ReactorSinks.java": "五、Sinks 工具类",
+                "ThreadingAndSchedulers.java": "三、线程与调度器"
+              }
+            }
           }
         }
       }
