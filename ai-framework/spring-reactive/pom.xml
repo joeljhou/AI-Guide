@@ -23,6 +23,11 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-webflux</artifactId>
         </dependency>
+        <!-- Jetty Core：用于 HttpHandler 的服务器适配示例 -->
+        <dependency>
+            <groupId>org.eclipse.jetty</groupId>
+            <artifactId>jetty-server</artifactId>
+        </dependency>
         <!-- 编译期工具：通过注解生成构造函数、Getter/Setter 等，减少样板代码 -->
         <dependency>
             <groupId>org.projectlombok</groupId>
