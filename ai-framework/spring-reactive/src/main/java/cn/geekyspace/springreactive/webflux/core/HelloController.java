@@ -1,4 +1,4 @@
-package cn.geekyspace.springreactive.webflux.controller;
+package cn.geekyspace.springreactive.webflux.core;
 
 import org.springframework.web.bind.annotation.*;
 import reactor.core.publisher.Flux;

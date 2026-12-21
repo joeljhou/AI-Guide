@@ -26,6 +26,7 @@
         }
       },
       "spring-reactive": {
+        "_text": "响应式编程",
         "src": {
           "main": {
             "java/cn/geekyspace/springreactive": {
@@ -35,6 +36,18 @@
                 "ProgrammaticSequence.java": "二、编程方式创建序列",
                 "ReactorSinks.java": "五、Sinks 工具类",
                 "ThreadingAndSchedulers.java": "三、线程与调度器"
+              },
+              "webflux": {
+                "core": {
+                  "_text": "响应式核心",
+                  "Lesson1HttpHandler.java": "一、同一个处理器接入三种服务器",
+                  "Lesson2SpecialBeanTypes.java": "二、七类特殊 Bean 的协作",
+                  "Lesson3FormData.java": "三、表单解码与请求内缓存",
+                  "Lesson4MultipartData.java": "四、三种读取方式的区别",
+                  "Lesson5ForwardedHeaders.java": "五、三种代理转发头处理模式",
+                  "Lesson6Filters.java": "六、执行顺序、短路与完成信号",
+                  "Lesson7Exceptions.java": "七、异常传播、状态映射与响应提交"
+                }
               }
             }
           }
